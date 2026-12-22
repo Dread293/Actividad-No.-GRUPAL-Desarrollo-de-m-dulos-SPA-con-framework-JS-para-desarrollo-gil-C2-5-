@@ -38,6 +38,12 @@ const router = createRouter({
   name: "users",
   component: () => import("../views/UsersView.vue"),
 },
+
+{
+  path: '/albums',
+  name: 'albums',
+  component: () => import('../views/AlbumsView.vue'),
+},
   ],
 });
 
