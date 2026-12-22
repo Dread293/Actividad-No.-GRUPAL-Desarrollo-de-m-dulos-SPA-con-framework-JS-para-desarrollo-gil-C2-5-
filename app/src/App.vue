@@ -10,6 +10,9 @@ import { RouterLink, RouterView } from 'vue-router';
         <RouterLink to="/posts" class="font-bold">
           Publicaciones
         </RouterLink>
+        <RouterLink to="/photos" class="font-bold">
+          Fotos
+        </RouterLink>
       </nav>
     </header>
 

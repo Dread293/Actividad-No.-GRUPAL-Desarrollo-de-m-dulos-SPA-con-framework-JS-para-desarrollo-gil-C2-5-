@@ -18,6 +18,11 @@ const router = createRouter({
       path: '/posts/:id',
       name: 'post-detail',
       component: () => import('../views/PostDetailView.vue')
+    },
+    {
+      path: '/photos',
+      name: 'photos',
+      component: () => import('../views/PhotosView.vue')
     }
   ]
 });
