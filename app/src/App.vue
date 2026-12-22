@@ -29,6 +29,9 @@ const enlaces = [
         >
           {{ enlace.texto }}
         </RouterLink>
+        <RouterLink to="/photos" class="font-bold">
+          Fotos
+        </RouterLink>
       </nav>
     </header>
 
